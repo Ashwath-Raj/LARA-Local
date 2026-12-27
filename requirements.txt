@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+google-genai
+networkx
+python-multipart
+passlib[bcrypt]
+pymupdf
+httpx
+pytest
+pytest-asyncio
